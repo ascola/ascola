@@ -1,9 +1,6 @@
 <h1 align="center">Hi 👋, I'm Aurora</h1>
 <h3 align="center">Computer Science Student | University of Salerno (UNISA)</h3>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ascola&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
