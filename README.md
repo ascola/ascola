@@ -11,6 +11,6 @@
 </p>
 
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ascola&show_icons=true&locale=en&layout=compact" alt="Most Used Languages" />
-  <img src="https://github-stats-extended.vercel.app/api?username=ascola&show_icons=true&locale=en" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ascola&show_icons=true&locale=en&layout=compact&langs_count=6" alt="Most Used Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ascola&show_icons=true&locale=en&hide_rank=true" alt="GitHub Stats" />
 </p>
